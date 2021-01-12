@@ -3,7 +3,7 @@
 ***
 
 ## 1.- Team Members
-
+![Captura](https://user-images.githubusercontent.com/59202258/104307573-ab125180-54cf-11eb-8158-44c6bfe20b48.PNG)
 
 ## 2.- Tools 🛠️
 > Trello: We use the Trello boards to report time
@@ -38,47 +38,55 @@ Only from develop brach
 > Create a new tag on every new production reléase with the followin format:
 * v{VersionName}-${versionCode}-{yyymmdd} 🡪 Example: v1.0.1-2-20201223
 
-## 4.- Methodology
-The Project Methodology is SAFE (an Agile methodology)
-Use the Planner to know and share the tasks with the rest of the team
-Use Trello to report the time for every task
-Atos developers must report the time in the project:
-SP.721383.010 SP721383000_OneSource
-Planner 🡪 Main board
-Allow us to know the tasks in the current sprint
-The tasks could be in the following columns/states:
-Backlog 🡪 The pool of tasks to do but not planified
-Design 🡪 To do tasks by design team. 
-Sprint 🡪 To do tasks by developers. 
-Testing 🡪 To do tasks by testers.
-Done 🡪 Tasks successfully tested
+## 4.- Methodology ✒️
+1. The Project Methodology is SAFE (an Agile methodology)
+     * Use the Planner to know and share the tasks with the rest of the team
+
+2. Use Trello to report the time for every task
+
+3. Atos developers must report the time in the project:
+     * SP.721383.010 SP721383000_OneSource
+
+
+4. Planner 🡪 Main board
+   *   Allow us to know the tasks in the current sprint
+   *   The tasks could be in the following columns/states:
+       *   Backlog 🡪 The pool of tasks to do but not planified
+       *   Design 🡪 To do tasks by design team. 
+       *   Sprint 🡪 To do tasks by developers. 
+       *   Testing 🡪 To do tasks by testers.
+       *   Done 🡪 Tasks successfully tested
 
 ### 4.1.- Methodology for developers
+
 Developers can find the tasks in the following state:
-Backlog, Design, Testing or Done 🡪 Tasks in those columns are ignored
-In the sprint solumn:
-Unassigned 🡪 Task assigned to nobody. If posible developers should pick the first in that status
-Task assigned to others 🡪 Ignore
-In progress 🡪 Task assigned to  the developer
-Completed 🡪 Developer is done with the task. The task must be move to te Testing column
+
+1. Backlog, Design, Testing or Done 🡪 Tasks in those columns are ignored
+2. In the sprint solumn:
+    * Unassigned 🡪 Task assigned to nobody. If posible developers should pick the first in that status
+    * Task assigned to others 🡪 Ignore
+    * In progress 🡪 Task assigned to  the developer
+    * Completed 🡪 Developer is done with the task. The task must be move to te Testing column
 
 
 ### 4.2.- Methodology for Testers
 Testers can find the tasks in the following state:
-Backlog, Design, Sprint or Done 🡪 Tasks in those columns are ignored
-In the Testing solumn:
-Unassigned 🡪 Task assigned to nobody. If posible testers should pick the first in that status
-Task assigned to others 🡪 Ignore
-In progress 🡪 Task assigned to  the developer
-Completed with error 🡪 Tester is done with the task. The task must be move to the Sprint columna
-Evidence an a explantation of the error must be added as a comment
-Completed without error 🡪 Tester is done with the task. The task must be move to te Complete columna
-Evidence an a explanation of the success must be added as a comment
+1. Backlog, Design, Sprint or Done 🡪 Tasks in those columns are ignored
+2. In the Testing solumn:
+    * Unassigned 🡪 Task assigned to nobody. If posible testers should pick the first in that status
+    * Task assigned to others 🡪 Ignore
+    * In progress 🡪 Task assigned to  the developer
+    * Completed with error 🡪 Tester is done with the task. The task must be move to the Sprint columna
+        * Evidence an a explantation of the error must be added as a comment
+    * Completed without error 🡪 Tester is done with the task. The task must be move to te Complete columna
+        * Evidence an a explanation of the success must be added as a comment
 
 
 ### 4.3.- Methodology: Definition of Done
-The Definition of Done sets when a task has finished
-Every team member should fit her/his tasks with that definition
+* The Definition of Done sets when a task has finished
+* Every team member should fit her/his tasks with that definition
+
+
 
 
 
