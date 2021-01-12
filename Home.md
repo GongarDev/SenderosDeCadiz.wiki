@@ -1,9 +1,10 @@
 
-# _**Atos Vote: Kick off for Developers**_
+# Atos Vote: Mobility – Kick off for Developers
 ***
-## 1.- Team Members
-![Captura](https://user-images.githubusercontent.com/59202258/104307573-ab125180-54cf-11eb-8158-44c6bfe20b48.PNG)
+## 1.- Team Members 🚀
+![Captura](https://user-images.githubusercontent.com/59202258/104311040-f418d480-54d4-11eb-9911-7e7fdadd4110.PNG)
 
+##
 ## 2.- Tools 🛠️
 > Trello: We use the Trello boards to report time
 * Android: [NAM Android Development | Trello](https://trello.com/b/jEPo0r6k/nam-android-development) 
@@ -21,7 +22,7 @@
 * [Web for online compilation 1](https://www.tutorialspoint.com/compile_swift_online.php)
 * [Web for online compilation 2](http://online.swiftplayground.run/)
 
-
+##
 ## 3.- GITHUB 📄
 > Proyecto GITHUB:
 * [ATOS_ONE_Vote_Android](https://github.gsissc.myatos.net/US-NYC-NAO-ATOSONE/ATOS_ONE_Vote_Android.git)
@@ -37,6 +38,7 @@ Only from develop brach
 > Create a new tag on every new production reléase with the followin format:
 * v{VersionName}-${versionCode}-{yyymmdd} 🡪 Example: v1.0.1-2-20201223
 
+##
 ## 4.- Methodology ✒️
 1. The Project Methodology is SAFE (an Agile methodology)
      * Use the Planner to know and share the tasks with the rest of the team
@@ -87,7 +89,7 @@ Testers can find the tasks in the following state:
 
 ![Captura2](https://user-images.githubusercontent.com/59202258/104310426-faf31780-54d3-11eb-98a7-362df6fda6b2.PNG)
 
-
+##
 ## 5.- Code Quality for developers
 1. Before start, read the Developers guide document
     * Android developers: read the Android/Java section
@@ -108,6 +110,14 @@ Testers can find the tasks in the following state:
     * Use private Access by default
     * Define test units if possible
 
+## Installation
 
+`git clone https://github.gsissc.myatos.net/US-NYC-NAO-ATOSONE/ATOS_ONE_Vote_IOS.git`
+
+`cd /ATOS_ONE_Vote_IOS.git`
+
+`pod install`
+
+Open with Xcode ./atosonetemplate.xcworkspace
 
 
