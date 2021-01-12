@@ -1,7 +1,6 @@
 
-# _**Atos Vote**_
+# _**Atos Vote: Kick off for Developers**_
 ***
-
 ## 1.- Team Members
 ![Captura](https://user-images.githubusercontent.com/59202258/104307573-ab125180-54cf-11eb-8158-44c6bfe20b48.PNG)
 
@@ -86,9 +85,28 @@ Testers can find the tasks in the following state:
 * The Definition of Done sets when a task has finished
 * Every team member should fit her/his tasks with that definition
 
+![Captura2](https://user-images.githubusercontent.com/59202258/104310426-faf31780-54d3-11eb-98a7-362df6fda6b2.PNG)
 
 
-
+## 5.- Code Quality for developers
+1. Before start, read the Developers guide document
+    * Android developers: read the Android/Java section
+    * iOS developers: read the iOS/Swift section
+1. As a quick reminder:
+    * Review the Utils and Constants classes 🡪 usually they have some useful code
+    * Write down what you want to do before coding
+        * Describe the process step by step 🡪 So you can identify key clases, methods…
+        * Document the code, specially all the public/protected methods
+    * Use the camelcase nomenclatura standard
+    * As a general rule, avoid write methods with more tan 20 lines
+        * Only in a few cases write methods with up to 40 lines
+    * Zero warnings in the new code
+        * In Android never set Context in a static property
+        * In iOs set external elements as optional
+        * Both Android Studio and Xcode suggest solutions for the common warnings
+        * Justify in a comment any warning you left in the code
+    * Use private Access by default
+    * Define test units if possible
 
 
 
